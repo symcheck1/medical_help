@@ -1,0 +1,138 @@
+{
+  "rules": [
+    {
+      "category": "Respiratory Emergency",
+      "urgency": "high",
+      "advice": "Seek urgent medical attention immediately.",
+      "keywords": [
+        "shortness of breath",
+        "difficulty breathing",
+        "cannot breathe",
+        "chest pain",
+        "tight chest",
+        "wheezing",
+        "severe cough with blood",
+        "coughing blood"
+      ]
+    },
+    {
+      "category": "Neurological Emergency",
+      "urgency": "high",
+      "advice": "Seek urgent medical attention immediately.",
+      "keywords": [
+        "fainted",
+        "fainting",
+        "seizure",
+        "convulsion",
+        "confusion",
+        "cannot walk",
+        "can hardly walk",
+        "loss of consciousness",
+        "slurred speech",
+        "weakness on one side",
+        "severe dizziness"
+      ]
+    },
+    {
+      "category": "Cardiovascular Concern",
+      "urgency": "high",
+      "advice": "Seek urgent medical attention immediately.",
+      "keywords": [
+        "rapid heartbeat",
+        "palpitations",
+        "irregular heartbeat",
+        "chest pressure",
+        "pain spreading to arm",
+        "pain spreading to jaw",
+        "swollen legs with breathlessness"
+      ]
+    },
+    {
+      "category": "Severe Infection / Systemic Illness",
+      "urgency": "high",
+      "advice": "Seek urgent medical attention, especially if symptoms are worsening.",
+      "keywords": [
+        "high fever",
+        "fever with rash",
+        "fever and confusion",
+        "stiff neck",
+        "persistent vomiting",
+        "dehydration",
+        "unable to drink",
+        "severe weakness"
+      ]
+    },
+    {
+      "category": "Flu-like / Viral Illness",
+      "urgency": "medium",
+      "advice": "Monitor symptoms, rest, hydrate, and consult a healthcare professional if symptoms persist or worsen.",
+      "keywords": [
+        "fever",
+        "cough",
+        "sore throat",
+        "fatigue",
+        "muscle aches",
+        "body aches",
+        "chills",
+        "runny nose",
+        "headache"
+      ]
+    },
+    {
+      "category": "Gastrointestinal Condition",
+      "urgency": "medium",
+      "advice": "Hydrate well and consult a healthcare professional if symptoms persist or worsen.",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "diarrhea",
+        "stomach cramps",
+        "abdominal pain",
+        "loss of appetite",
+        "bloated stomach",
+        "indigestion"
+      ]
+    },
+    {
+      "category": "Skin / Allergy Condition",
+      "urgency": "medium",
+      "advice": "Monitor the rash or allergic symptoms and seek care if they spread, worsen, or affect breathing.",
+      "keywords": [
+        "rash",
+        "itching",
+        "hives",
+        "swelling",
+        "skin redness",
+        "allergic reaction",
+        "puffy face"
+      ]
+    },
+    {
+      "category": "Musculoskeletal Condition",
+      "urgency": "medium",
+      "advice": "Rest the affected area and seek care if pain is severe, persistent, or limits movement.",
+      "keywords": [
+        "muscle aches",
+        "joint pain",
+        "back pain",
+        "leg pain",
+        "neck pain",
+        "stiff joints",
+        "body pain"
+      ]
+    },
+    {
+      "category": "General Mild Condition",
+      "urgency": "low",
+      "advice": "Mild symptoms detected. Self-care may be sufficient, but monitor for changes.",
+      "keywords": [
+        "mild headache",
+        "sneezing",
+        "minor cough",
+        "tired",
+        "light fatigue",
+        "slight sore throat"
+      ]
+    }
+  ]
+}

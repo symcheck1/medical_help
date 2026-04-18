@@ -1,0 +1,23 @@
+SYMCheck Local Setup
+====================
+
+1. Install Node.js once on the computer.
+2. Open this project folder in a terminal.
+3. Run:
+   npm install
+4. Optional: copy .env.example to .env
+5. Start the project:
+   npm start
+6. Open:
+   http://localhost:3000
+
+This version uses a very small local SQLite database.
+No MySQL, PostgreSQL, XAMPP, or cloud setup is required.
+
+The database file is created automatically in:
+  db/medical.db
+
+Demo accounts:
+- admin / admin123
+- doctor1 / doctor123
+- patient1 / patient123
